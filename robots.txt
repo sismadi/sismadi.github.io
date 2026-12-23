@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://web.donat.id/sitemap.xml
+Sitemap: https://sismadi.com/sitemap.xml
